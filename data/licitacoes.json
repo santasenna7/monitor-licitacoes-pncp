@@ -29347,9 +29347,9 @@
     "modalidade": "Dispensa de Licitação",
     "orgao": "MINAS GERAIS SECRETARIA DE ESTADO DA EDUCACAO",
     "objeto": "Artigos de limpeza e higiene destinados ao atendimento das necessidades da Superintendência Regional de Ensino de Barbacena.",
-    "valor_estimado": 6877.95,
+    "valor_estimado": "6877.95",
     "data_encerramento": "2026-12-09",
-    "dias_restantes": 11,
+    "dias_restantes": "11",
     "municipio": "Barbacena",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18715599000105/2026/841"
