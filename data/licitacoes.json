@@ -31303,5 +31303,35 @@
     "municipio": "Coronel Pacheco",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18338152000164/2026/153"
+  },
+  {
+    "data_execucao": "2026-12-07 12:01",
+    "fonte": "empresa",
+    "empresa": "Drogaria Costa & Costa de Barbacena",
+    "numero_pncp": "18431312000620-1-000575/2026",
+    "modalidade": "Pregão - Eletrônico",
+    "orgao": "MUNICIPIO DE UBERLANDIA",
+    "objeto": "Futura e eventual aquisição de medicamentos de uso humano, que serão utilizados pelos pacientes atendidos na Rede Municipal de Saúde de Uberlândia.",
+    "valor_estimado": "10864132.0",
+    "data_encerramento": "2026-12-14",
+    "dias_restantes": "7",
+    "municipio": "Uberlândia",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18431312000620/2026/575"
+  },
+  {
+    "data_execucao": "2026-12-07 12:01",
+    "fonte": "empresa",
+    "empresa": "Drogaria Costa & Costa de Barbacena",
+    "numero_pncp": "18428888000123-1-000229/2026",
+    "modalidade": "Pregão - Eletrônico",
+    "orgao": "MUNICIPIO DE CONQUISTA",
+    "objeto": "[Publicenter] - Aquisição de medicamentos através de Registro de Preços, destinados ao abastecimento da Farmácia de Minas do município, visando atender aos pacientes usuários do SUS, sendo o fornecimento através de receituário médico",
+    "valor_estimado": "130685.01",
+    "data_encerramento": "2026-12-18",
+    "dias_restantes": "11",
+    "municipio": "Conquista",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18428888000123/2026/229"
   }
 ]
