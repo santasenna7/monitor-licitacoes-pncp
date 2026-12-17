@@ -34417,9 +34417,9 @@
     "modalidade": "Concorrência - Eletrônica",
     "orgao": "MUNICIPIO DE MARIANA",
     "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) NA REFORMA DE UNIDADES HABITACIONAIS EXISTENTES E NA CONSTRUÇÃO DE NOVAS UNIDADES HABITACIONAIS DE INTERESSE SOCIAL EM MARIANA/MG, ABRANGENDO A SEDE E AS ZONAS URBANAS DOS DISTRITOS, EM 02 (DOIS) LOTES, COM FORNECIMENTO INTEGRAL DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS, FERRAMENTAS, TRANSPORTE E DEMAIS RECURSOS NECESSÁRIOS À EXECUÇÃO PELA CONTRATADA.",
-    "valor_estimado": 66452636.57,
+    "valor_estimado": "66452636.57",
     "data_encerramento": "2027-01-15",
-    "dias_restantes": 29,
+    "dias_restantes": "29",
     "municipio": "Mariana",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18295303000144/2026/363"
@@ -34432,9 +34432,9 @@
     "modalidade": "Concorrência - Eletrônica",
     "orgao": "MUNICIPIO DE CORONEL FABRICIANO",
     "objeto": "Contratação de empresa, por menor preço global e sob regime de empreitada global, com medições unitárias, com fornecimento de mão-de-obra, materiais e equipamentos, para execução de serviços de hidrossemeadura, para estabilização de solo e taludes, no Município de Coronel Fabriciano/MG, em atendimento à Secretaria de Governança de Planejamento, Meio Ambiente e Habitação, tendo como fonte receita, Recursos não Vinculados de Impostos.",
-    "valor_estimado": 2894170.0,
+    "valor_estimado": "2894170.0",
     "data_encerramento": "2027-01-12",
-    "dias_restantes": 26,
+    "dias_restantes": "26",
     "municipio": "Coronel Fabriciano",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/19875046000182/2026/181"
@@ -34447,11 +34447,41 @@
     "modalidade": "Dispensa de Licitação",
     "orgao": "CENTRO FEDERAL DE EDUCACAO TECNOLOGICA DE MINAS GERAIS",
     "objeto": "COMPRA SECADORES DE CABELO PARA USO NOS LABORATÓRIO DO CURSO DE ENG. METALURGICA/TEC.\nMETALURGIA",
-    "valor_estimado": 995.6,
+    "valor_estimado": "995.6",
+    "data_encerramento": "2026-12-23",
+    "dias_restantes": "6",
+    "municipio": "Belo Horizonte",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/17220203000196/2026/241"
+  },
+  {
+    "data_execucao": "2026-12-17 22:56",
+    "fonte": "empresa",
+    "empresa": "Drogaria Costa & Costa de Barbacena",
+    "numero_pncp": "18715383000140-1-000975/2026",
+    "modalidade": "Dispensa de Licitação",
+    "orgao": "MUNICIPIO DE BELO HORIZONTE",
+    "objeto": "DISPENSA EMERGENCIAL PARA AQUISÇÃO DE MEDICAMENTOS PADRONIZADOS V",
+    "valor_estimado": "",
+    "data_encerramento": "2026-12-28",
+    "dias_restantes": "11",
+    "municipio": "Belo Horizonte",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18715383000140/2026/975"
+  },
+  {
+    "data_execucao": "2026-12-17 22:56",
+    "fonte": "empresa",
+    "empresa": "J.L. TREINAMENTOS E CONSULTORIA LTDA",
+    "numero_pncp": "17220203000196-1-000242/2026",
+    "modalidade": "Dispensa de Licitação",
+    "orgao": "CENTRO FEDERAL DE EDUCACAO TECNOLOGICA DE MINAS GERAIS",
+    "objeto": "Mesa para desenho técnico dupla, destinada ao uso em salas de aula e laboratórios acadêmicos dos cursos de Arquitetura e áreas afins, com capacidade para acomodar 02 (dois) usuários simultaneamente. Deverá possuir 02 (dois) tampos independentes, com dimensões aproximadas de 100 x 80 cm cada, confeccionados em painel de madeira reconstituída ou material de características equivalentes, com espessura mínima de 18 mm, apropriados para atividades de desenho técnico.",
+    "valor_estimado": 35852.25,
     "data_encerramento": "2026-12-23",
     "dias_restantes": 6,
     "municipio": "Belo Horizonte",
     "uf": "MG",
-    "link": "https://pncp.gov.br/app/editais/17220203000196/2026/241"
+    "link": "https://pncp.gov.br/app/editais/17220203000196/2026/242"
   }
 ]
