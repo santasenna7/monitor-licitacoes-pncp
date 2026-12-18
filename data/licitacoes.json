@@ -34477,9 +34477,9 @@
     "modalidade": "Dispensa de Licitação",
     "orgao": "CENTRO FEDERAL DE EDUCACAO TECNOLOGICA DE MINAS GERAIS",
     "objeto": "Mesa para desenho técnico dupla, destinada ao uso em salas de aula e laboratórios acadêmicos dos cursos de Arquitetura e áreas afins, com capacidade para acomodar 02 (dois) usuários simultaneamente. Deverá possuir 02 (dois) tampos independentes, com dimensões aproximadas de 100 x 80 cm cada, confeccionados em painel de madeira reconstituída ou material de características equivalentes, com espessura mínima de 18 mm, apropriados para atividades de desenho técnico.",
-    "valor_estimado": 35852.25,
+    "valor_estimado": "35852.25",
     "data_encerramento": "2026-12-23",
-    "dias_restantes": 6,
+    "dias_restantes": "6",
     "municipio": "Belo Horizonte",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/17220203000196/2026/242"
