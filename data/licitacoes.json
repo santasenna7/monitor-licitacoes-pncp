@@ -34794,7 +34794,7 @@
     "objeto": "CONSTITUI OBJETO DA PRESENTE LICITAÇÃO A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE EQUIPAMENTOS, FORNECIMENTO DE MATERIAIS, MONTAGEM E DISPONIBILIZAÇÃO DE ESTRUTURAS, BEM COMO PRESTAÇÃO DE SERVIÇOS DE APOIO NECESSÁRIOS À REALIZAÇÃO DO RODEIO NO MUNICÍPIO DE NOVA RESENDE/MG ANO DE 2027, INCLUINDO TODOS OS RECURSOS OPERACIONAIS NECESSÁRIOS AO PLENO FUNCIONAMENTO DO EVENTO, EM ATENDIMENTO AO CONVÊNIO DO REGIME SIMPLIFICADO Nº 295/2026, PROCESSO Nº 71000.039370/2026-22, FIRMADO COM O MINI",
     "valor_estimado": "",
     "data_encerramento": "2027-01-04",
-    "dias_restantes": 17,
+    "dias_restantes": "17",
     "municipio": "Nova Resende",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18187823000133/2026/55"
@@ -34807,9 +34807,9 @@
     "modalidade": "Pregão - Eletrônico",
     "orgao": "HOSPITAL MUNICIPAL DR GIL ALVES",
     "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE REAGENTES LABORATORIAIS, CONTROLES E CALIBRADORES EM COMODATO COM OS ANALISADORES DE: GASOMETRIA, BIOQUÍMICA, ÍONS, COAGULAÇÃO, POINT OF CARE E HEMATOLOGIA, APARELHOS NOVOS E COMPLETOS, INCLUINDO MANUTENÇÃO E TREINAMENTO PARA ATENDER AS NECESSIDADES DO LABORATÓRIO DO HOSPITAL MUNICIPAL DR. GIL ALVES DE BOCAIUVA-MG.",
-    "valor_estimado": 1921137.0,
+    "valor_estimado": "1921137.0",
     "data_encerramento": "2026-12-28",
-    "dias_restantes": 10,
+    "dias_restantes": "10",
     "municipio": "Bocaiúva",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/04842827000101/2026/113"
@@ -34824,7 +34824,7 @@
     "objeto": "Aquisição de mobiliário plástico, compreendendo banqueta plástica, cadeira bistrô e mesa plástica, destinados à estruturação e adequação dos espaços de atendimento, convivência e apoio, visando proporcionar melhores condições de uso, conforto, funcionalidade e organização dos ambientes utilizados pelos usuários atendidos pelas unidades sob responsabilidade administrativa da Secretaria De Governança De Assistência Social (SGASO), tendo como fonte de receita Recursos não Vinculados de Impostos e Transferência de Recursos do Fundo Nacional de Assistência Social - FNAS.",
     "valor_estimado": "",
     "data_encerramento": "2027-01-05",
-    "dias_restantes": 18,
+    "dias_restantes": "18",
     "municipio": "Coronel Fabriciano",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/19875046000182/2026/186"
@@ -34837,9 +34837,9 @@
     "modalidade": "Dispensa de Licitação",
     "orgao": "MUNICIPIO DE BETIM",
     "objeto": "[Portal de Compras Públicas] - FORNECIMENTO DE PRODUTOS PERSONALIZADOS DESTINADOS AS PREMIAÇÕES E EVENTOS PROMOVIDOS PELA SUPERINTENDÊNCIA DE IGUALDADE, COMPREENDENDO A CONFECÇÃO DE FAIXAS, COROA E FIGURINOS COMPLETO PARA OS VENCEDORES DO CONCURSO DA CORTE REAL MOMESCA DO CARNAVAL 2026/2027,E FAIXAS PARA OS VENCEDORES DO CONCURSO BELEZA NEGRA 2026, CONFORME ESPECIFICAÇÃO CONTASTE NO TERMO REFERENCIA.",
-    "valor_estimado": 29930.02,
+    "valor_estimado": "29930.02",
     "data_encerramento": "2026-12-29",
-    "dias_restantes": 11,
+    "dias_restantes": "11",
     "municipio": "Betim",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18715391000196/2026/353"
@@ -34854,7 +34854,7 @@
     "objeto": "Contratação de empresa especializada para fornecimento de equipamentos esportivos para a prática de treinamentos estruturados em futsal, volêi, basquete, badminton, vôlei de praia e peteca, Conforme convênio nº 1481003628/2026/SEDESE, plano de trabalho 001276/2026",
     "valor_estimado": "",
     "data_encerramento": "2026-12-23",
-    "dias_restantes": 5,
+    "dias_restantes": "5",
     "municipio": "Coronel Murta",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18348722000105/2026/58"
@@ -34869,9 +34869,24 @@
     "objeto": "Contratação de empresa especializada para fornecimento de equipamentos esportivos para a prática de treinamentos estruturados em futsal, volêi, basquete, badminton, vôlei de praia e peteca, Conforme convênio nº 1481003628/2026/SEDESE, plano de trabalho 001276/2026.",
     "valor_estimado": "",
     "data_encerramento": "2026-12-23",
-    "dias_restantes": 5,
+    "dias_restantes": "5",
     "municipio": "Coronel Murta",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18348722000105/2026/59"
+  },
+  {
+    "data_execucao": "2026-12-18 23:06",
+    "fonte": "empresa",
+    "empresa": "J.L. TREINAMENTOS E CONSULTORIA LTDA",
+    "numero_pncp": "32308233000142-1-000042/2026",
+    "modalidade": "Dispensa de Licitação",
+    "orgao": "CIMOG - CONSORCIO INTERMUNICIPAL DA BAIXA MOGIANA",
+    "objeto": "Contratação de empresa especializada para fornecimento, implantação e configuração de\nrelógio eletrônico de ponto, bem como licenciamento de uso de sistema web de registro\neletrônico de ponto, incluindo instalação, integração, treinamento, suporte técnico e\nmanutenção, destinado ao registro, controle, gerenciamento e acompanhamento da jornada\nde trabalho dos servidores e colaboradores do Consórcio Intermunicipal da Baixa Mogiana –\nCIMOG, conforme especificações e condições constantes no Termo de Referência",
+    "valor_estimado": 12121.72,
+    "data_encerramento": "2027-01-18",
+    "dias_restantes": 31,
+    "municipio": "Guaxupé",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/32308233000142/2026/42"
   }
 ]
