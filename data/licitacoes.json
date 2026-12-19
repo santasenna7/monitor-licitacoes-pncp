@@ -34882,9 +34882,9 @@
     "modalidade": "Dispensa de Licitação",
     "orgao": "CIMOG - CONSORCIO INTERMUNICIPAL DA BAIXA MOGIANA",
     "objeto": "Contratação de empresa especializada para fornecimento, implantação e configuração de\nrelógio eletrônico de ponto, bem como licenciamento de uso de sistema web de registro\neletrônico de ponto, incluindo instalação, integração, treinamento, suporte técnico e\nmanutenção, destinado ao registro, controle, gerenciamento e acompanhamento da jornada\nde trabalho dos servidores e colaboradores do Consórcio Intermunicipal da Baixa Mogiana –\nCIMOG, conforme especificações e condições constantes no Termo de Referência",
-    "valor_estimado": 12121.72,
+    "valor_estimado": "12121.72",
     "data_encerramento": "2027-01-18",
-    "dias_restantes": 31,
+    "dias_restantes": "31",
     "municipio": "Guaxupé",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/32308233000142/2026/42"
