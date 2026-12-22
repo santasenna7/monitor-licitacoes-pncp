@@ -35122,9 +35122,9 @@
     "modalidade": "Dispensa de Licitação",
     "orgao": "MUNICIPIO DE FORMIGA",
     "objeto": "[LICITANET] - AQUISIÇÃO DE EQUIPAMENTOS, MOBILIÁRIOS E MATERIAIS DESTINADOS À IMPLANTAÇÃO DE UMA SALA MULTISSENSORIAL NO CENTRO MUNICIPAL DE APOIO E APRENDIZAGEM – CEMAP A FIM DE AMPLIAR OS RECURSOS E AS ESTRATÉGIAS PEDAGÓGICAS OFERECIDOS AOS ESTUDANTES, FORTALECENDO AS AÇÕES DE INCLUSÃO, EQUIDADE E PROMOÇÃO DO DESENVOLVIMENTO INTEGRAL, EM CONSONÂNCIA COM AS DIRETRIZES DA EDUCAÇÃO INCLUSIVA CONFORME EMENDA PREVISTA NA LEI 6.508 DE 2025, EM CONFORMIDADE COM A EMENDA A LOM 28/2023.",
-    "valor_estimado": 59290.64,
+    "valor_estimado": "59290.64",
     "data_encerramento": "2026-12-28",
-    "dias_restantes": 7,
+    "dias_restantes": "7",
     "municipio": "Formiga",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/16784720000125/2026/273"
@@ -35137,11 +35137,26 @@
     "modalidade": "Dispensa de Licitação",
     "orgao": "CAMARA MUNICIPAL DE ERVALIA",
     "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada para prestação de serviços de assessoria técnica, consultoria, capacitação prática e apoio técnico-operacional à elaboração, consolidação, regulamentação, implantação e publicação do Plano de Contratações Anual – PCA 2027 da Câmara Municipal de Ervália/MG, durante 60 (sessenta) dias, com atendimento presencial e remoto.",
-    "valor_estimado": 27433.33,
+    "valor_estimado": "27433.33",
     "data_encerramento": "2026-12-28",
-    "dias_restantes": 7,
+    "dias_restantes": "7",
     "municipio": "Ervália",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/73920332000168/2026/30"
+  },
+  {
+    "data_execucao": "2026-12-22 04:18",
+    "fonte": "empresa",
+    "empresa": "J.L. TREINAMENTOS E CONSULTORIA LTDA",
+    "numero_pncp": "18419374000101-1-000038/2026",
+    "modalidade": "Dispensa de Licitação",
+    "orgao": "GOVERNADOR VALADARES CAMARA MUNICIPAL",
+    "objeto": "Aquisição Equipamentos de informática e recursos audiovisuais que proporcionem melhores condições de trabalho aos servidores, contribuindo para a modernização da infraestrutura tecnológica, a eficiência dos serviços administrativos, a realização de reuniões e apresentações institucionais e o adequado funcionamento dos espaços de uso coletivo.Smart TV 55 polegadas – resolução 4K UHDSmart TV 75 polegadas – resolução 4K UHDForno micro-ondas – capacidade de 32 litrosNotebook profissional – tela 15,6 polegadas, processador de alto desempenho, 16 GB RAM e SSD 512 GBMochila para notebookMonitor ergonômico.",
+    "valor_estimado": 63076.1,
+    "data_encerramento": "2026-12-29",
+    "dias_restantes": 7,
+    "municipio": "Governador Valadares",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18419374000101/2026/38"
   }
 ]
