@@ -35467,11 +35467,41 @@
     "modalidade": "Pregão - Eletrônico",
     "orgao": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
     "objeto": "Contratação de empresa especializada em prestação de serviços continuados de manutenção predial, de caráter preventivo, corretivo e serviços eventuais, com fornecimento de mão de obra, materiais, insumos para atendimento das necessidades dos imóveis das unidades vinculadas à Gerência Executiva do INSS em Barbacena, Gerência Executiva do INSS em Juiz de Fora, Gerência Executiva do INSS em Diamantina e à Gerência Executiva do INSS em Montes Claros.",
-    "valor_estimado": 10007129.16,
+    "valor_estimado": "10007129.16",
     "data_encerramento": "2026-12-31",
-    "dias_restantes": 9,
+    "dias_restantes": "9",
     "municipio": "Belo Horizonte",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/29979036000140/2026/202"
+  },
+  {
+    "data_execucao": "2026-12-23 03:34",
+    "fonte": "empresa",
+    "empresa": "J.L. TREINAMENTOS E CONSULTORIA LTDA",
+    "numero_pncp": "18307496000106-1-000065/2026",
+    "modalidade": "Concorrência - Eletrônica",
+    "orgao": "MUNICIPIO DE SARDOA",
+    "objeto": "Contratação de empresa especializada em engenharia civil para execução de pavimentação com blocos de concreto intertravado na via de acesso à Escola Municipal Professora Maria Nascente Silva, com parte de recursos do Plano de Ação: 09032025-082891/2025 - Emenda Parlamentar 202537340001 - Newton Cardoso JR, em conformidade com os projetos, planilha orçamentária, cronogramas e demais documentos técnicos integrantes do Edital e seus Anexos.",
+    "valor_estimado": "588569.86",
+    "data_encerramento": "2027-01-05",
+    "dias_restantes": "13",
+    "municipio": "Sardoá",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18307496000106/2026/65"
+  },
+  {
+    "data_execucao": "2026-12-23 03:34",
+    "fonte": "empresa",
+    "empresa": "J.L. TREINAMENTOS E CONSULTORIA LTDA",
+    "numero_pncp": "18338830000199-1-000113/2026",
+    "modalidade": "Concorrência - Eletrônica",
+    "orgao": "MUNICIPIO DE IAPU",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA, DESTINADOS À MANUTENÇÃO PREDIAL PREVENTIVA E CORRETIVA, CONSERVAÇÃO E EXECUÇÃO DE PEQUENOS REPAROS NOS IMÓVEIS PÚBLICOS MUNICIPAIS, A SEREM EXECUTADOS SOB DEMANDA, DE NATUREZA NÃO CONTÍNUA, SEM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA, COMPREENDENDO SERVIÇOS DE PINTURA, ALVENARIA, REMOÇÃO E INSTALAÇÃO DE PISOS E REVESTIMENTOS, REPAROS E SUBSTITUIÇÃO DE PORTAS E JANELAS, MANUTENÇÃO DE TELHADOS, COBERTURAS, CALHAS, INSTALAÇÕES HIDRÁULICAS, SANITÁRIAS E ELÉTRICAS ACESSÓRIAS ÀS INTERVENÇÕES PREDIAIS, DENTRE OUTROS SERVIÇOS DE NATUREZA SEMELHANTE, COM FORNECIMENTO DE MATERIAIS, PEÇAS, INSUMOS, FERRAMENTAS, EQUIPAMENTOS, MÃO DE OBRA E DEMAIS RECURSOS NECESSÁRIOS À CORRETA E COMPLETA EXECUÇÃO DOS SERVIÇOS, TENDO COMO REFERÊNCIA OS PREÇOS CONSTANTES DA TABELA SINAPI, VIGENTE PARA O ESTADO DE MINAS GERAIS, COM DESONERAÇÃO.",
+    "valor_estimado": "4000000.0",
+    "data_encerramento": "2027-01-12",
+    "dias_restantes": "20",
+    "municipio": "Iapu",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18338830000199/2026/113"
   }
 ]
