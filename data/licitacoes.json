@@ -36067,11 +36067,26 @@
     "modalidade": "Concorrência - Eletrônica",
     "orgao": "MUNICIPIO DE VICOSA",
     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA ELABORAÇÃO DOS PROJETOS BÁSICO E EXECUTIVO, E EXECUÇÃO DAS OBRAS IMPLANTAÇÃO DO NOVO SISTEMA DE ABASTECIMENTO DE ÁGUA – ETA III-TURVO LIMPO – VIÇOSA/MG, EM REGIME DE CONTRATAÇÃO INTEGRADA, COM RECURSOS DO NOVO PAC",
-    "valor_estimado": 27229926.29,
+    "valor_estimado": "27229926.29",
     "data_encerramento": "2027-02-25",
-    "dias_restantes": 60,
+    "dias_restantes": "60",
     "municipio": "Viçosa",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18132449000179/2027/1"
+  },
+  {
+    "data_execucao": "2026-12-27 08:39",
+    "fonte": "empresa",
+    "empresa": "J.L. TREINAMENTOS E CONSULTORIA LTDA",
+    "numero_pncp": "18338129000170-1-000118/2026",
+    "modalidade": "Concorrência - Eletrônica",
+    "orgao": "MUNICIPIO DE BELMIRO BRAGA",
+    "objeto": "Contratação de Empresa para a execução da Construção da Capela Mortuária no Município de Belmiro Braga/MG, compreendendo o fornecimento de mão de obra qualificada, máquinas, equipamentos e demais recursos operacionais necessários à execução dos serviços, conforme especificações técnicas, projeto, memorial descritivo e demais documentos.",
+    "valor_estimado": 511630.61,
+    "data_encerramento": "2027-01-19",
+    "dias_restantes": 23,
+    "municipio": "Belmiro Braga",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18338129000170/2026/118"
   }
 ]
