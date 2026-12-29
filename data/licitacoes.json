@@ -36234,7 +36234,7 @@
     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ESTUDOS GEOFÍSICOS E HIDROGEOLÓGICOS, ELABORAÇÃO DE LAUDOS TÉCNICOS, REGULARIZAÇÃO DOS RECURSOS HÍDRICOS COM OBTENÇÃO DAS LICENÇAS E OUTORGAS NECESSÁRIAS, PERFURAÇÃO E IMPLANTAÇÃO DE POÇO TUBULAR PROFUNDO NO ESTÁDIO MUNICIPAL DR. JOAQUIM VILELA, EM BOA ESPERANÇA/MG, INCLUINDO FORNECIMENTO E INSTALAÇÃO DOS EQUIPAMENTOS NECESSÁRIOS AO FUNCIONAMENTO DO SISTEMA DE BOMBEAMENTO E DEMAIS PROVIDÊNCIAS NECESSÁRIAS.",
     "valor_estimado": "",
     "data_encerramento": "2027-01-07",
-    "dias_restantes": 10,
+    "dias_restantes": "10",
     "municipio": "Boa Esperança",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18239590000175/2026/259"
@@ -36249,7 +36249,7 @@
     "objeto": "Aquisição de aparelhos médicos hospitalares, fracassados no Pregão Eletrônico nº 012/2026, Processo Licitatório nº 035/2026, para atender ao Plano de Ação aprovado pelo Município de Coronel Fabriciano/MG, em resposta ao “Acordo judicial para reparação integral e definitiva relativa ao rompimento da Barragem de Fundão”, EIXO 3: Fortalecimento, ampliação e melhorias da infraestrutura de saúde, conforme regulamentação estabelecida pela Portaria GM/MS nº 8.118, de 17 de setembro de 2025, que dispõe sobre a autorização de repasse de recursos ao municípios listados no anexo 15, para suprir a demandas do Hospital Doutor José Maria Morais (HJMM), em atendimento à Secretaria de Governança da Saúde, tendo como fonte de receita, Transferências Fundo a Fundo de Recursos do SUS Provenientes do Governo Federal.",
     "valor_estimado": "",
     "data_encerramento": "2027-01-05",
-    "dias_restantes": 8,
+    "dias_restantes": "8",
     "municipio": "Coronel Fabriciano",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/19875046000182/2026/187"
@@ -36262,9 +36262,9 @@
     "modalidade": "Pregão - Eletrônico",
     "orgao": "CAMPO BELO CAMARA MUNICIPAL",
     "objeto": "Contratação de empresa especializada para fornecimento de 4 (quatro) câmeras robóticas PTZ 4K60 com tecnologia NDI, 1 (uma) controladora PTZ IP e execução de serviço completo de instalação com 180 metros de cabeamento CAT6, fixação, configuração, integração ao vMix, testes e treinamento operacional, na sede atual da Câmara Municipal de Campo Belo/MG.",
-    "valor_estimado": 69145.33,
+    "valor_estimado": "69145.33",
     "data_encerramento": "2027-01-14",
-    "dias_restantes": 17,
+    "dias_restantes": "17",
     "municipio": "Campo Belo",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/20929212000165/2027/1"
@@ -36277,9 +36277,9 @@
     "modalidade": "Pregão - Eletrônico",
     "orgao": "CAMARA MUNICIPAL DE NOVA BELEM",
     "objeto": "CONTRATAÇÃO DE EMPRESA PARA LICENCIAMENTO DE USO DE SISTEMAS DE TECNOLOGIA INTEGRADOS, PARA A GESTÃO PÚBLICA MUNICIPAL, PARA ATENDER AS DEMANDAS DESTA ENTIDADE, SENDO EM AMBIENTE NUVEM (DATA CENTER EXTERNO), COM OS SERVIÇOS DE CONVERSÃO DE DADOS, IMPLANTAÇÃO, MIGRAÇÃO DE DADOS PRÉ-EXISTENTES, TREINAMENTO, MANUTENÇÃO, SUPORTE TÉCNICO E ACOMPANHAMENTO DURANTE O PERÍODO CONTRATUAL, E QUE ATENDAM AOS REQUISITOS DO SIAFIC – SISTEMA ÚNICO E INTEGRADO DE EXECUÇÃO ORÇAMENTÁRIA, ADMINISTRAÇÃO FINANCEIRA E CONTROLE EM UM MESMO AMBIENTE VIRTUAL ADVINDO, PELO DECRETO FEDERAL Nº 10.540/2020.",
-    "valor_estimado": 192326.0,
+    "valor_estimado": "192326.0",
     "data_encerramento": "2027-01-07",
-    "dias_restantes": 10,
+    "dias_restantes": "10",
     "municipio": "Nova Belém",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/01901900000172/2026/1"
@@ -36292,9 +36292,9 @@
     "modalidade": "Pregão - Eletrônico",
     "orgao": "CAMPO BELO CAMARA MUNICIPAL",
     "objeto": "Contratação de empresa especializada para fornecimento de 4 (quatro) câmeras robóticas PTZ 4K60 com tecnologia NDI, 1 (uma) controladora PTZ IP e execução de serviço completo de instalação com 180 metros de cabeamento CAT6, fixação, configuração, integração ao vMix, testes e treinamento operacional, na sede atual da Câmara Municipal de Campo Belo/MG.",
-    "valor_estimado": 69145.33,
+    "valor_estimado": "69145.33",
     "data_encerramento": "2027-01-14",
-    "dias_restantes": 17,
+    "dias_restantes": "17",
     "municipio": "Campo Belo",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/20929212000165/2026/74"
@@ -36307,11 +36307,26 @@
     "modalidade": "Pregão - Eletrônico",
     "orgao": "MUNICIPIO DE SAO GONCALO DO SAPUCAI",
     "objeto": "Aquisição de materiais didáticos estruturados impressos, com recursos digitais, avaliação da aprendizagem, materiais de apoio aos docentes e gestores, acessibilidade e assessoria pedagógica vinculada à implantação e utilização da solução, destinados à pré-escola 4 e 5 anos e ao Ensino Fundamental 1º ao 9º ano da Rede Municipal de Ensino do Município de São Gonçalo do Sapucaí - MG",
-    "valor_estimado": 6472960.0,
+    "valor_estimado": "6472960.0",
     "data_encerramento": "2027-01-05",
-    "dias_restantes": 8,
+    "dias_restantes": "8",
     "municipio": "São Gonçalo do Sapucaí",
     "uf": "MG",
     "link": "https://pncp.gov.br/app/editais/18712158000150/2026/66"
+  },
+  {
+    "data_execucao": "2026-12-29 04:28",
+    "fonte": "empresa",
+    "empresa": "J.L. TREINAMENTOS E CONSULTORIA LTDA",
+    "numero_pncp": "18414565000180-1-000074/2026",
+    "modalidade": "Concorrência - Eletrônica",
+    "orgao": "MUNICIPIO DE PEDRA AZUL",
+    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DO POTAL DA CIDADE DE PEDRA AZULMG LOCALIZADO NA BR 251 ENTRONCAMENTO COM A BR 116, CONFORME ORIENTAÇÕES E RECURSOS ORIUNDOS DA TRANSFERENCIA ESPECIAL ESTADUAL,  INDICAÇÃO Nº 163571 E RESOLUÇÃO SEGOVMG Nº 162025.",
+    "valor_estimado": 749514.9,
+    "data_encerramento": "2027-01-18",
+    "dias_restantes": 20,
+    "municipio": "Pedra Azul",
+    "uf": "MG",
+    "link": "https://pncp.gov.br/app/editais/18414565000180/2026/74"
   }
 ]
